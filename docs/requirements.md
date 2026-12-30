@@ -30,7 +30,7 @@ The requirements of these requirements.
 
 | ID | Requirement | Status | Proof |
 | ---- | ------------- | -------- | ------- |
-| R3.1 | The code is at <https://github.com/richelbilderbeek/AutoMix> | Done | [1](https://github.com/richelbilderbeek/AutoMix) |
+| R3.1 | The code is in [a public repository](https://github.com/richelbilderbeek/AutoMix) | Done | [1](https://github.com/richelbilderbeek/AutoMix) |
 
 ## 4. Continuous integration
 
