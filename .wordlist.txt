@@ -3,3 +3,7 @@ Bilderbeek's
 Codecov
 Hastie's
 Richèl
+CI
+GoatCounter
+Zensical
+ID
